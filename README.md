@@ -8,6 +8,7 @@ Public privacy-policy directory for ParaElys software and websites.
 
 - **Media — ParaElys (Android):** https://paraelys.github.io/ParaElys/media-privacy.html
 - **Jump of Records (Android):** https://paraelys.github.io/ParaElys/jump-of-records-privacy.html
+- **Elderdoom by Paradise (Android and Windows):** https://paraelys.github.io/ParaElys/elderdoom-privacy.html
 - `player-privacy.html` is retained as a compatibility redirect for an older Media policy URL.
 
 Each future app, game or website should have its **own accurate privacy policy page** describing that product's data access, collection, sharing, retention, security and deletion. The homepage is a directory, not a substitute for product-specific disclosure.
@@ -17,6 +18,7 @@ Each future app, game or website should have its **own accurate privacy policy p
 - `index.html` — directory named **PE — Privacy Policy**
 - `media-privacy.html` — bilingual Russian/English policy for Media 1.0.0
 - `jump-of-records-privacy.html` — English/Ukrainian/Russian policy for the offline Android Jump of Records 1.0.0 (build 6)
+- `elderdoom-privacy.html` — English, Ukrainian and Russian for Elderdoom 0.0.0 (Android 21 and Windows)
 - `player-privacy.html` — Media policy redirect
 - `privacy.css` — responsive styling without third-party scripts
 - `favicon.svg` — PE website mark
